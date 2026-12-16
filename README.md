@@ -20,13 +20,12 @@ A Student Grade Management System built using Python, Streamlit and SQLite.
 ## Screenshots
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+<img width="1872" height="888" alt="Dashboard Student" src="https://github.com/user-attachments/assets/695ce0e2-6909-4677-ae86-2a1864022589" />
 
 ### Add Student
-![Add Student](screenshots/add_student.png)
-
+<img width="1881" height="903" alt="Add Student" src="https://github.com/user-attachments/assets/1c914951-142b-4ade-9011-cd24ecec755d" />
 ### View Students
-![View Students](screenshots/view_students.png)
+<img width="1887" height="882" alt="View Student" src="https://github.com/user-attachments/assets/c7f59625-8a09-4af8-8513-bffbef531537" />
 
 ## Installation
 
